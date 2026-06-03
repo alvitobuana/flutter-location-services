@@ -1,0 +1,25 @@
+name: tugas_location_services
+description: "Tugas Location Services menggunakan Geolocator dan Geocoding"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Package untuk mendapatkan koordinat GPS perangkat
+  geolocator: ^13.0.2
+
+  # Package untuk konversi alamat <-> koordinat
+  geocoding: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
